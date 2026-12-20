@@ -1,42 +1,52 @@
 #!/usr/bin/env python3
-"""Greg the Raccoon Pays No Rent.
+"""Derek May Visit. The Corgi May Not
 
 Entry for the make.fun bounty "The Funniest Text Your Dog Would Send You":
 one line, at most 160 characters, written to entry.txt.
 
-Tournament (14 original candidates, saturated clusters avoided: shoe,
-cheese/sandwich, per-my-last-bark, vacuum, squeaky toy, squirrel, legally,
-mailman, union, vet/car-ride, second dog). Scored LOL / dog voice / fresh:
+Round 2 note: the previous entry (a raccoon trash report) ranked
+387/4438, so this resubmission changes angle completely: no guarding
+report, no window, no trash. The dog is now a smell detective ruling
+on the owner's late-night social life from the evidence on one coat.
 
- 1. greg raccoon trash rent ............ 9/9/9  WINNER
- 2. indoor tree, do not pee ............ 9/9/7
- 3. siri on the counter ................ 8/8/9
- 4. walk later, leash agrees ........... 8/10/6
- 5. dale grilled, not invited .......... 8/9/6 (food-envy adjacent)
- 6. kevin the cat on the fence ......... 8/9/7
- 7. cicada screaming match ............. 8/8/8
- 8. tiny hat, neighbor kids salute ..... 8/7/8
- 9. thunder, guarding the bathtub ...... 7/9/7
-10. suitcase sit-in .................... 7/9/6
-11. baby dropped one noodle ............ 7/8/8
-12. sprinkler attacks the fence ........ 7/8/7
-13. grandma good boy x14 ............... 6/9/7
-14. dad sneezed, hiding from thunder ... 7/8/8
+Tournament (14 original candidates, saturated clusters avoided: AirPod,
+squirrel, sandwich/cheese, raccoon, shoe, per-my-last-bark, vacuum,
+squeaky toy, legally, mailman, union, vet/car-ride). Scored /25 as
+LOL 10 + believable dog voice 8 + fresh premise 7:
 
-Pairwise: winner vs runner-up (tree) — Greg wins on a named third party,
-a clock time, and a consequence still standing (the bones are gone, the
-dog did his best from behind glass). Vs the field's strongest cliche
-(shoe hostage / corporate bark memo): fresher premise, believable dog
-voice, no human office or legal vocabulary. Thumbnail: first eight words
-already read as a dog reporting a break-in.
+ 1. derek / corgi coat verdict ........ 10/8/6 = 24  WINNER
+ 2. leo in 3b trumpet band ............  9/8/7 = 24
+ 3. priya yoga, breathing on you ......  9/8/7 = 24
+ 4. mrs. patel, running out of barks ..  8/8/7 = 23
+ 5. cone of shame, mr. alvarez ........  8/8/7 = 23
+ 6. twins, hose, refilling bucket .....  8/8/7 = 23
+ 7. mia, 14 cheerios, calls me dada ...  8/8/6 = 22
+ 8. doorbell on tv was early ..........  8/8/6 = 22
+ 9. grandma on ipad, talking to nose ..  8/7/7 = 22
+10. mr. okafor's empty bench ..........  7/8/7 = 22
+11. alarm snoozed, whole face .........  9/8/5 = 22
+12. garden glove on mrs. chen tulips ..  8/6/7 = 21
+13. dad snoring in my spot ............  7/8/6 = 21
+14. sprinkler fence standoff ..........  7/8/6 = 21
+
+Tie-break pairwise (LOL is the judge's first criterion): the winner
+beats Leo's trumpet band and Priya's yoga on the deadpan verdict --
+a named third party (Derek), a clock time (11:48), a specific count
+(two french fries, four sniffs), and a ruling still standing in the
+last sentence. Against the old raccoon entry it is shorter, owner-
+focused, and lands its punchline as a decision instead of a report.
+Against the saturated field (corporate bark memo, squirrel standoff,
+sandwich replacement) it uses none of those premises: the fries are
+evidence, not a request. Thumbnail: the first eight words already
+read as a dog interrogating a late arrival by nose.
 """
 
 import os
 
 ENTRY = (
-    "you left at 8:03 and greg the raccoon opened our trash like he pays "
-    "rent here. i guarded the window for 40 minutes. greg has the chicken "
-    "bones. i did my best"
+    "you got home at 11:48 smelling of a corgi, two french fries and "
+    "a man named derek. i sniffed your coat 4 times and counting. "
+    "derek may visit. the corgi may not"
 )
 
 FALLBACK_ENTRY = ENTRY
